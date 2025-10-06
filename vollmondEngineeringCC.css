@@ -1,0 +1,142 @@
+body{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+	font-family: Helvetica Cyr;
+	
+}
+.container{
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+.container{
+	justify-content: center;
+	align-items: center;
+	font-size: 20px;
+}
+.intro{
+	align-items: center;
+	text-align: center;
+}
+.image{
+	margin-top:16px;
+	align-items: center;
+	text-align: center;
+}
+.clientDetails{
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	padding-top:35px;
+	padding:20px;
+	margin:auto;
+    background-color:hsl(0, 60%,16.7%);
+    border-radius: 6px;
+    width:300px;
+
+}
+.b{
+	border:2px solid hsl(0, 60%,16.7%);
+	margin-top:17px;
+	margin: 10px;
+	font-size: 18px;
+	font-family: sans-serif;
+	border:none;
+	padding:8px;
+	width:90%;
+	background:transparent;
+	border-radius: 6px;
+	transition:background ease-in 0.4s;
+	cursor:pointer;
+	background-color:hsl(0, 60%,16.7%);
+}
+.b:hoover{
+	clor:ghostwhite;
+	background-color:hsl(0, 60%,16.7%);
+}
+.b a{
+	text-decoration: none;
+	color: white
+}
+.detail{
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+input{
+	border:1px solid black;
+	border-radius: 6px;
+	font-size:23px;
+	outline:none;
+}
+label{
+	font-size:20px;
+	color:whitesmoke;
+}
+textarea{
+	border-radius: 6px;
+	font-family: Helvetica Cyr;
+	text-align: left;
+	outline: none;
+	font-size:15px;
+	padding:20px;
+	row:70px;
+	cols:70px;
+}
+.ClientDetails{
+	margin-top: 30px;
+	background-color: orange;
+}
+.headings{
+	display: flex;
+	font-size: 20px;
+	font-weight: bold;
+	justify-content: space-between;
+}
+.labels{
+	margin: auto;
+	display: flex;
+	display:grid;
+	grid-template-columns:repeat(11, 1fr);
+	gap:8px;
+}
+.items input{
+	font-size: 17px;
+	width:35px;
+}
+.items{
+	font-family:Helvetica Cyr ;
+	padding:10px;
+	margin: auto;
+	display: flex;
+	display:grid;
+	grid-template-columns:repeat(11, 1fr);
+	gap:8px;
+}
+.guidance{
+	background-color:orange;
+}
+.guidance .top-labels{
+	padding:4px;
+	display:flex;
+	justify-content: space-between;
+}
+select{
+	height:25px;
+	width:35px;
+}
+.total{
+	padding:5px;
+	color:whitesmoke;
+	display: flex;
+	justify-content: space-between;
+}
+.total h3{
+	color:maroon;
+	padding-left:45px;
+}
+.total h4{
+	color:maroon;
+	padding-right:30px;
+}
